@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome (1876) HORSE MAGNIFIER - YouTube",
+  "Type": "App",
+  "Id": "qbmS4CtBgUmZadjePPoQ3w",
+  "Reference": "dY0thA9Kc0ejYD3T0O30Fg/qbmS4CtBgUmZadjePPoQ3w",
+  "Created": "2026-05-12T21:23:48.5172084Z",
+  "Updated": "2026-05-12T21:23:48.5172084Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.31.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Edge Review — APP-2832-837",
+  "Type": "App",
+  "Id": "LXykTJcKjEyYeunDMieTtQ",
+  "Reference": "dY0thA9Kc0ejYD3T0O30Fg/LXykTJcKjEyYeunDMieTtQ",
+  "Created": "2026-05-12T22:10:52.9243115Z",
+  "Updated": "2026-05-12T22:10:52.9243115Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.31.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
